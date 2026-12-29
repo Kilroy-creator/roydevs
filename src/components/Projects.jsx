@@ -47,21 +47,21 @@ export default function Projects() {
       }
     },
     {
-      id: 2,
-      title: 'Portfolio & Blog Platform',
-      description: 'A modern developer portfolio with integrated blogging capabilities, dark/light theme toggle, and SEO optimization for maximum visibility.',
-      image: '📝',
-      tech: ['Vue.js', 'Tailwind CSS', 'Node.js', 'Express.js'],
-      tags: ['Full Stack', 'Frontend'],
-      link: 'https://github.com/Kilroy-creator/roydevs.git',
-      demo: 'https://roydevs.netlify.app/',
-      featured: true,
-      stats: {
-        rating: 4.8,
-        downloads: 1200,
-        stars: 156
-      }
-    },
+     id: 2,
+     title: 'Farmart',
+     description: "A full-stack e-commerce marketplace for buying and selling farm animals in Kenya.",
+     image: '🐄',
+     tech: ['React', 'Flask-CORS', 'Python', 'Flask', 'Mongoose', 'TypeScript', 'Vite'],
+     tags: ['Full Stack', 'Frontend'],
+     link: 'https://github.com/njoroofficial/farmart.git',
+     demo: 'https://farmart-pearl.vercel.app/',
+     featured: true,
+     stats: {
+      rating: 4.8,
+      downloads: 1200,
+      stars: 156
+  }
+},
     {
       id: 3,
       title: 'FarmTech Kenya',
@@ -95,19 +95,19 @@ export default function Projects() {
       }
     },
     {
-      id: 5,
-      title: 'Social Media Analytics Dashboard',
-      description: 'Comprehensive analytics platform tracking social media performance across multiple platforms with real-time insights and detailed reporting.',
-      image: '📱',
-      tech: ['React', 'Node.js', 'MongoDB', 'Chart.js'],
+      id: 2,
+      title: 'Portfolio & Blog Platform',
+      description: 'A modern developer portfolio with integrated blogging capabilities, dark/light theme toggle, and SEO optimization for maximum visibility.',
+      image: '📝',
+      tech: ['Vue.js', 'Tailwind CSS', 'Node.js', 'Express.js'],
       tags: ['Full Stack', 'Frontend'],
-      link: 'https://github.com/royhenry877/social-analytics',
-      demo: '#',
-      featured: false,
+      link: 'https://github.com/Kilroy-creator/roydevs.git',
+      demo: 'https://roydevs.netlify.app/',
+      featured: true,
       stats: {
-        rating: 4.6,
+        rating: 4.8,
         downloads: 1200,
-        stars: 98
+        stars: 156
       }
     },
     {
