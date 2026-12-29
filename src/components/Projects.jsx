@@ -103,7 +103,7 @@ export default function Projects() {
       tags: ['Full Stack', 'Frontend'],
       link: 'https://github.com/Kilroy-creator/roydevs.git',
       demo: 'https://roydevs.netlify.app/',
-      featured: true,
+      featured: false,
       stats: {
         rating: 4.8,
         downloads: 1200,
