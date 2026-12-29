@@ -95,7 +95,7 @@ export default function Projects() {
       }
     },
     {
-      id: 2,
+      id: 5,
       title: 'Portfolio & Blog Platform',
       description: 'A modern developer portfolio with integrated blogging capabilities, dark/light theme toggle, and SEO optimization for maximum visibility.',
       image: '📝',
